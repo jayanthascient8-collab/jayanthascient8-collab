@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, I'm Hettiarachchige Jayantha
 
-<!--
-**jayanthascient8-collab/jayanthascient8-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Positions
+- AI / ML Research Engineer - Medical Field
+- AI / ML Engineer - Healthcare & Neuroscience
 
-Here are some ideas to get you started:
+## Qualifications
+- BSc Biological Sciences - University of Sri Jayewardenepura
+- PGD in Counselling Psychology - University of Colombo
+- ML / AI Engineering - SLIIT
+- Python Programming - University of Moratuwa
+- Web Design and Web Front-End Development - University of Moratuwa
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Specializations
+- Machine Learning and Deep Learning Specialization - by Andrew Ng
+- Computational Neuroscience - University of Washington, Coursera
+- Medical Neuroscience - Duke University, Coursera
+- fMRI and Fundamental Neuroimaging - Johns Hopkins University, Coursera
